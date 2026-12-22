@@ -14,8 +14,8 @@ const ASCII_CHARS =
 
 // Performance settings
 const DESKTOP_COLUMNS = 150;
-const MOBILE_COLUMNS = 90;
-const FRAME_INTERVAL = 80; // Approximately 12 FPS
+const MOBILE_COLUMNS = 150;
+const FRAME_INTERVAL = 50; // Approximately 12 FPS
 
 let isPlaying = true;
 let animationId = null;
