@@ -13,7 +13,7 @@ const ASCII_CHARS =
 
 // Performance settings
 const DESKTOP_COLUMNS = 120;
-const MOBILE_COLUMNS = 90;
+const MOBILE_COLUMNS = 105;
 const FRAME_INTERVAL = 80; // Approximately 12 FPS
 
 let isPlaying = true;
