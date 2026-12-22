@@ -1,7 +1,6 @@
 
 const video = document.getElementById("sourceVideo");
 const output = document.getElementById("asciiOutput");
-const upload = document.getElementById("videoUpload");
 const playPauseBtn = document.getElementById("playPauseBtn");
 
 const canvas = document.createElement("canvas");
@@ -157,20 +156,6 @@ playPauseBtn.addEventListener("click", () => {
     }
 });
 
-upload.addEventListener("change", (event) => {
-    const file = event.target.files[0];
-
-    if (!file || !file.type.startsWith("video/")) return;
-
-    const videoURL = URL.createObjectURL(file);
-
-    video.src = videoURL;
-    video.load();
-
-    video.onloadeddata = () => {
-        startRendering();
-    };
-});
 
 video.addEventListener("loadeddata", () => {
     startRendering();
