@@ -13,9 +13,9 @@ const ASCII_CHARS =
     " .'`^\":,;Il!i><~+_-?][}{1)(|/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$";
 
 // Performance settings
-const DESKTOP_COLUMNS = 150;
-const MOBILE_COLUMNS = 150;
-const FRAME_INTERVAL = 50; // Approximately 12 FPS
+const DESKTOP_COLUMNS = 120;
+const MOBILE_COLUMNS = 90;
+const FRAME_INTERVAL = 80; // Approximately 12 FPS
 
 let isPlaying = true;
 let animationId = null;
